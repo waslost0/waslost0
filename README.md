@@ -5,9 +5,9 @@
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=waslost0" alt="waslost0" /></p>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-4%2C728%20hrs%204%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-4%2C734%20hrs%2016%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-99%20hrs%2027%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-104%20hrs%2052%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-10.44%20million%20lines%20of%20code-blue?style=flat)
 
@@ -50,44 +50,44 @@ Sunday                   647 commits         ░░░░░░░░░░░�
 🕑︎ Time Zone: Europe/Moscow
 
 💬 Programming Languages: 
-Dart                     24 hrs 34 mins      ██████████████░░░░░░░░░░░   56.67 % 
-Other                    8 hrs 44 mins       █████░░░░░░░░░░░░░░░░░░░░   20.17 % 
-YAML                     4 hrs 4 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.40 % 
-Markdown                 2 hrs 11 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.06 % 
-Kotlin                   46 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.79 % 
+Dart                     24 hrs 31 mins      ██████████████░░░░░░░░░░░   56.88 % 
+Other                    8 hrs 44 mins       █████░░░░░░░░░░░░░░░░░░░░   20.29 % 
+YAML                     4 hrs 3 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.40 % 
+Markdown                 2 hrs               █░░░░░░░░░░░░░░░░░░░░░░░░   04.67 % 
+Kotlin                   46 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.80 % 
 
 🔥 Editors: 
-Opencode Cli             16 hrs 17 mins      █████████░░░░░░░░░░░░░░░░   37.56 % 
-Android Studio           14 hrs 38 mins      ████████░░░░░░░░░░░░░░░░░   33.78 % 
-Chrome                   6 hrs 25 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.80 % 
-Rocket.Chat              5 hrs 6 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.77 % 
-Terminal                 41 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.60 % 
+Opencode Cli             16 hrs 6 mins       █████████░░░░░░░░░░░░░░░░   37.38 % 
+Android Studio           14 hrs 33 mins      ████████░░░░░░░░░░░░░░░░░   33.79 % 
+Chrome                   6 hrs 25 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.89 % 
+Rocket.Chat              5 hrs 6 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.84 % 
+Terminal                 41 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.61 % 
 
 💻 Operating System: 
-Mac                      43 hrs 21 mins      █████████████████████████   100.00 % 
+Mac                      43 hrs 6 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 35 hrs 50 mins (82.63%)
+⏱ AI Coding Time: 35 hrs 35 mins (82.55%)
 
-✍️ 1,781 lines written by AI, 937 lines written by hand (65.53% AI-written)
+✍️ 1,578 lines written by AI, 896 lines written by hand (63.78% AI-written)
 
-🔤 26,796,006 Input Tokens, 6,136,089 Output Tokens
+🔤 26,565,764 Input Tokens, 6,108,323 Output Tokens
 
-💵 $5426.48 Estimated AI Cost This Week
+💵 $5417.45 Estimated AI Cost This Week
 
-🧠 83 AI Sessions, 789 AI Prompts
+🧠 81 AI Sessions, 788 AI Prompts
 
-DeepSeek                 1,860 lines         █████████████████████████   100.00 % 
+DeepSeek                 1,608 lines         █████████████████████████   100.00 % 
 GLM                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 65.53% of written lines came from AI
+⚖️ Balanced with AI — 63.78% of written lines came from AI
 📄 Detailed Prompter — average 595 characters per prompt
 🔁 Iterative Prompter — average 10 prompts per session
-🔍 Hands-On Reviewer — 96.45% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 96.89% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Dart** 
@@ -103,6 +103,6 @@ Astro                    1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 28/11/2026 05:59:52 UTC
+ Last Updated on 29/11/2026 05:09:55 UTC
 <!--END_SECTION:waka-->
 
