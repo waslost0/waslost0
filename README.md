@@ -50,29 +50,29 @@ Sunday                   647 commits         ░░░░░░░░░░░�
 🕑︎ Time Zone: Europe/Moscow
 
 💬 Programming Languages: 
-Dart                     24 hrs 31 mins      ██████████████░░░░░░░░░░░   56.88 % 
-Other                    8 hrs 44 mins       █████░░░░░░░░░░░░░░░░░░░░   20.29 % 
-YAML                     4 hrs 3 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.40 % 
-Markdown                 2 hrs               █░░░░░░░░░░░░░░░░░░░░░░░░   04.67 % 
-Kotlin                   46 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.80 % 
+Dart                     24 hrs 31 mins      ██████████████░░░░░░░░░░░   56.55 % 
+Other                    8 hrs 49 mins       █████░░░░░░░░░░░░░░░░░░░░   20.34 % 
+YAML                     4 hrs 14 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.76 % 
+Markdown                 2 hrs 1 min         █░░░░░░░░░░░░░░░░░░░░░░░░   04.65 % 
+Kotlin                   46 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.79 % 
 
 🔥 Editors: 
-Opencode Cli             16 hrs 6 mins       █████████░░░░░░░░░░░░░░░░   37.38 % 
-Android Studio           14 hrs 33 mins      ████████░░░░░░░░░░░░░░░░░   33.79 % 
-Chrome                   6 hrs 25 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.89 % 
-Rocket.Chat              5 hrs 6 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.84 % 
-Terminal                 41 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.61 % 
+Opencode Cli             16 hrs 6 mins       █████████░░░░░░░░░░░░░░░░   37.15 % 
+Android Studio           14 hrs 45 mins      █████████░░░░░░░░░░░░░░░░   34.02 % 
+Chrome                   6 hrs 29 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.98 % 
+Rocket.Chat              5 hrs 6 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.77 % 
+Terminal                 41 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.60 % 
 
 💻 Operating System: 
-Mac                      43 hrs 6 mins       █████████████████████████   100.00 % 
+Mac                      43 hrs 22 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 35 hrs 35 mins (82.55%)
+⏱ AI Coding Time: 35 hrs 35 mins (82.03%)
 
-✍️ 1,578 lines written by AI, 896 lines written by hand (63.78% AI-written)
+✍️ 1,578 lines written by AI, 901 lines written by hand (63.65% AI-written)
 
 🔤 26,565,764 Input Tokens, 6,108,323 Output Tokens
 
@@ -84,7 +84,7 @@ DeepSeek                 1,608 lines         ███████████�
 GLM                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 63.78% of written lines came from AI
+⚖️ Balanced with AI — 63.65% of written lines came from AI
 📄 Detailed Prompter — average 595 characters per prompt
 🔁 Iterative Prompter — average 10 prompts per session
 🔍 Hands-On Reviewer — 96.89% of changed lines were hand-edited
@@ -103,6 +103,6 @@ Astro                    1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 29/11/2026 05:09:55 UTC
+ Last Updated on 30/11/2026 05:47:54 UTC
 <!--END_SECTION:waka-->
 
