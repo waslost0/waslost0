@@ -50,42 +50,42 @@ Sunday                   667 commits         ░░░░░░░░░░░�
 🕑︎ Time Zone: Europe/Moscow
 
 💬 Programming Languages: 
-Other                    9 hrs 32 mins       ██████░░░░░░░░░░░░░░░░░░░   25.99 % 
-Dart                     7 hrs 5 mins        █████░░░░░░░░░░░░░░░░░░░░   19.31 % 
-Markdown                 5 hrs 59 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.31 % 
-YAML                     4 hrs 29 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.26 % 
-Bash                     2 hrs 6 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.75 % 
+Other                    10 hrs 53 mins      ███████░░░░░░░░░░░░░░░░░░   29.47 % 
+Dart                     8 hrs               █████░░░░░░░░░░░░░░░░░░░░   21.70 % 
+Markdown                 5 hrs 15 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.22 % 
+YAML                     4 hrs 45 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.86 % 
+JSON                     1 hr 30 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.10 % 
 
 🔥 Editors: 
-Opencode Cli             13 hrs 52 mins      █████████░░░░░░░░░░░░░░░░   37.81 % 
-Rocket.Chat              9 hrs 7 mins        ██████░░░░░░░░░░░░░░░░░░░   24.87 % 
-Android Studio           8 hrs 19 mins       ██████░░░░░░░░░░░░░░░░░░░   22.67 % 
-Chrome                   4 hrs 43 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.85 % 
-Figma                    24 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.11 % 
+Opencode Cli             13 hrs 8 mins       █████████░░░░░░░░░░░░░░░░   35.56 % 
+Rocket.Chat              8 hrs 59 mins       ██████░░░░░░░░░░░░░░░░░░░   24.35 % 
+Android Studio           7 hrs 23 mins       █████░░░░░░░░░░░░░░░░░░░░   20.02 % 
+Chrome                   6 hrs 43 mins       █████░░░░░░░░░░░░░░░░░░░░   18.19 % 
+Figma                    23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.06 % 
 
 💻 Operating System: 
-Mac                      36 hrs 42 mins      █████████████████████████   100.00 % 
+Mac                      36 hrs 56 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 28 hrs 42 mins (78.2%)
+⏱ AI Coding Time: 27 hrs 8 mins (73.49%)
 
-✍️ 0 lines written by AI, 86 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 54 lines written by hand (0.0% AI-written)
 
-🔤 26,805,583 Input Tokens, 3,569,212 Output Tokens
+🔤 26,877,082 Input Tokens, 3,406,653 Output Tokens
 
-💵 $1529.89 Estimated AI Cost This Week
+💵 $1412.30 Estimated AI Cost This Week
 
-🧠 66 AI Sessions, 553 AI Prompts
+🧠 57 AI Sessions, 473 AI Prompts
 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 GLM                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📚 Verbose Prompter — average 2,852 characters per prompt
+📚 Verbose Prompter — average 2,669 characters per prompt
 🔁 Iterative Prompter — average 8 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
@@ -103,6 +103,6 @@ Astro                    1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 07/12/2026 05:50:04 UTC
+ Last Updated on 08/12/2026 09:31:15 UTC
 <!--END_SECTION:waka-->
 
