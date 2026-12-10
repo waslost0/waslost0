@@ -5,42 +5,42 @@
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=waslost0" alt="waslost0" /></p>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-4%2C765%20hrs%2055%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-4%2C769%20hrs%2059%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-137%20hrs%2035%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-142%20hrs%2044%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-10.93%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-40.63%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 864.8 kB Used in GitHub's Storage 
+> 📦 2.7 MB Used in GitHub's Storage 
  > 
-> 🏆 497 Contributions in the Year 2026
+> 🏆 621 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
 > 📜 68 Public Repositories 
  > 
-> 🔑 66 Private Repositories 
+> 🔑 154 Private Repositories 
  > 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                16735 commits       ███████████░░░░░░░░░░░░░░   45.66 % 
-🌆 Daytime                16402 commits       ███████████░░░░░░░░░░░░░░   44.75 % 
-🌃 Evening                3431 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.36 % 
-🌙 Night                  86 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.23 % 
+🌞 Morning                109172 commits      ██████████░░░░░░░░░░░░░░░   41.46 % 
+🌆 Daytime                144857 commits      ██████████████░░░░░░░░░░░   55.01 % 
+🌃 Evening                9199 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   03.49 % 
+🌙 Night                  93 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
 ```
-📅 **I'm Most Productive on Tuesday** 
+📅 **I'm Most Productive on Friday** 
 
 ```text
-Monday                   7432 commits        █████░░░░░░░░░░░░░░░░░░░░   20.28 % 
-Tuesday                  7837 commits        █████░░░░░░░░░░░░░░░░░░░░   21.38 % 
-Wednesday                5502 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.01 % 
-Thursday                 6853 commits        █████░░░░░░░░░░░░░░░░░░░░   18.70 % 
-Friday                   7497 commits        █████░░░░░░░░░░░░░░░░░░░░   20.45 % 
-Saturday                 866 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   02.36 % 
-Sunday                   667 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.82 % 
+Monday                   45245 commits       ████░░░░░░░░░░░░░░░░░░░░░   17.18 % 
+Tuesday                  53173 commits       █████░░░░░░░░░░░░░░░░░░░░   20.19 % 
+Wednesday                49313 commits       █████░░░░░░░░░░░░░░░░░░░░   18.73 % 
+Thursday                 53938 commits       █████░░░░░░░░░░░░░░░░░░░░   20.48 % 
+Friday                   57618 commits       █████░░░░░░░░░░░░░░░░░░░░   21.88 % 
+Saturday                 2376 commits        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.90 % 
+Sunday                   1658 commits        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.63 % 
 ```
 
 
@@ -50,42 +50,42 @@ Sunday                   667 commits         ░░░░░░░░░░░�
 🕑︎ Time Zone: Europe/Moscow
 
 💬 Programming Languages: 
-Other                    11 hrs 10 mins      ████████░░░░░░░░░░░░░░░░░   31.64 % 
-Dart                     8 hrs 19 mins       ██████░░░░░░░░░░░░░░░░░░░   23.58 % 
-Markdown                 5 hrs 45 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.30 % 
-YAML                     4 hrs 1 min         ███░░░░░░░░░░░░░░░░░░░░░░   11.40 % 
-JSON                     1 hr 40 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.73 % 
+Other                    11 hrs 45 mins      ████████░░░░░░░░░░░░░░░░░   33.59 % 
+Dart                     8 hrs 41 mins       ██████░░░░░░░░░░░░░░░░░░░   24.84 % 
+Markdown                 6 hrs 4 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.37 % 
+YAML                     4 hrs 18 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.33 % 
+JSON                     1 hr 34 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.51 % 
 
 🔥 Editors: 
-Opencode Cli             12 hrs 45 mins      █████████░░░░░░░░░░░░░░░░   36.12 % 
-Rocket.Chat              8 hrs 44 mins       ██████░░░░░░░░░░░░░░░░░░░   24.74 % 
-Chrome                   6 hrs 46 mins       █████░░░░░░░░░░░░░░░░░░░░   19.19 % 
-Android Studio           6 hrs 16 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.76 % 
-Figma                    23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.11 % 
+Opencode Cli             12 hrs 12 mins      █████████░░░░░░░░░░░░░░░░   34.88 % 
+Rocket.Chat              9 hrs 18 mins       ███████░░░░░░░░░░░░░░░░░░   26.59 % 
+Chrome                   6 hrs 41 mins       █████░░░░░░░░░░░░░░░░░░░░   19.14 % 
+Android Studio           6 hrs               ████░░░░░░░░░░░░░░░░░░░░░   17.19 % 
+Figma                    27 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.29 % 
 
 💻 Operating System: 
-Mac                      35 hrs 18 mins      █████████████████████████   100.00 % 
+Mac                      34 hrs 58 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 25 hrs 42 mins (72.81%)
+⏱ AI Coding Time: 24 hrs 34 mins (70.23%)
 
-✍️ 0 lines written by AI, 24 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 20 lines written by hand (0.0% AI-written)
 
-🔤 23,261,622 Input Tokens, 3,155,704 Output Tokens
+🔤 22,655,730 Input Tokens, 2,832,947 Output Tokens
 
-💵 $1581.27 Estimated AI Cost This Week
+💵 $1744.49 Estimated AI Cost This Week
 
-🧠 52 AI Sessions, 438 AI Prompts
+🧠 45 AI Sessions, 369 AI Prompts
 
 GLM                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📚 Verbose Prompter — average 2,845 characters per prompt
+📄 Detailed Prompter — average 617 characters per prompt
 🔁 Iterative Prompter — average 8 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
@@ -93,16 +93,16 @@ DeepSeek                 0 lines             ░░░░░░░░░░░�
 **I Mostly Code in Dart** 
 
 ```text
-Dart                     38 repos            █████████░░░░░░░░░░░░░░░░   36.54 % 
-Python                   35 repos            ████████░░░░░░░░░░░░░░░░░   33.65 % 
-JavaScript               5 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.81 % 
-PHP                      5 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.81 % 
-Astro                    1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.96 % 
+Dart                     90 repos            ████████████░░░░░░░░░░░░░   48.13 % 
+Python                   37 repos            █████░░░░░░░░░░░░░░░░░░░░   19.79 % 
+PHP                      29 repos            ████░░░░░░░░░░░░░░░░░░░░░   15.51 % 
+JavaScript               6 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.21 % 
+TypeScript               1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.53 % 
 ```
 
 
 
 
- Last Updated on 09/12/2026 09:11:10 UTC
+ Last Updated on 10/12/2026 13:22:15 UTC
 <!--END_SECTION:waka-->
 
