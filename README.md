@@ -5,9 +5,9 @@
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=waslost0" alt="waslost0" /></p>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-4%2C774%20hrs%2020%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-4%2C779%20hrs%209%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-146%20hrs%2040%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-151%20hrs%2015%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-40.63%20million%20lines%20of%20code-blue?style=flat)
 
@@ -50,42 +50,42 @@ Sunday                   1658 commits        ░░░░░░░░░░░�
 🕑︎ Time Zone: Europe/Moscow
 
 💬 Programming Languages: 
-Other                    13 hrs 33 mins      █████████░░░░░░░░░░░░░░░░   37.46 % 
-Dart                     11 hrs 59 mins      ████████░░░░░░░░░░░░░░░░░   33.11 % 
-YAML                     4 hrs 15 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.78 % 
-Markdown                 3 hrs 23 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.37 % 
-JSON                     59 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.72 % 
+Other                    13 hrs 58 mins      ██████████░░░░░░░░░░░░░░░   39.13 % 
+Dart                     12 hrs 30 mins      █████████░░░░░░░░░░░░░░░░   35.02 % 
+YAML                     3 hrs 40 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.30 % 
+Markdown                 2 hrs 9 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.05 % 
+JavaScript               39 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.86 % 
 
 🔥 Editors: 
-Opencode Cli             11 hrs 23 mins      ████████░░░░░░░░░░░░░░░░░   31.47 % 
-Rocket.Chat              9 hrs 10 mins       ██████░░░░░░░░░░░░░░░░░░░   25.36 % 
-Chrome                   7 hrs 44 mins       █████░░░░░░░░░░░░░░░░░░░░   21.37 % 
-Android Studio           7 hrs 25 mins       █████░░░░░░░░░░░░░░░░░░░░   20.49 % 
-Terminal                 10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.47 % 
+Opencode Cli             10 hrs 23 mins      ███████░░░░░░░░░░░░░░░░░░   29.11 % 
+Rocket.Chat              10 hrs              ███████░░░░░░░░░░░░░░░░░░   28.01 % 
+Chrome                   7 hrs 46 mins       █████░░░░░░░░░░░░░░░░░░░░   21.77 % 
+Android Studio           6 hrs 53 mins       █████░░░░░░░░░░░░░░░░░░░░   19.32 % 
+Terminal                 14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.67 % 
 
 💻 Operating System: 
-Mac                      36 hrs 12 mins      █████████████████████████   100.00 % 
+Mac                      35 hrs 41 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 24 hrs 19 mins (67.19%)
+⏱ AI Coding Time: 21 hrs 1 min (58.89%)
 
-✍️ 0 lines written by AI, 680 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 675 lines written by hand (0.0% AI-written)
 
-🔤 21,895,185 Input Tokens, 2,592,117 Output Tokens
+🔤 17,081,900 Input Tokens, 2,230,753 Output Tokens
 
-💵 $1636.42 Estimated AI Cost This Week
+💵 $1417.63 Estimated AI Cost This Week
 
-🧠 43 AI Sessions, 400 AI Prompts
+🧠 36 AI Sessions, 322 AI Prompts
 
 GLM                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📄 Detailed Prompter — average 895 characters per prompt
+📄 Detailed Prompter — average 807 characters per prompt
 🔁 Iterative Prompter — average 9 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
@@ -103,6 +103,6 @@ TypeScript               1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 11/12/2026 13:55:37 UTC
+ Last Updated on 12/12/2026 13:59:38 UTC
 <!--END_SECTION:waka-->
 
