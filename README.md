@@ -5,9 +5,9 @@
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=waslost0" alt="waslost0" /></p>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-4%2C779%20hrs%209%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-4%2C783%20hrs%2012%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-151%20hrs%2015%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-154%20hrs%2036%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-40.63%20million%20lines%20of%20code-blue?style=flat)
 
@@ -50,7 +50,7 @@ Sunday                   1658 commits        ░░░░░░░░░░░�
 🕑︎ Time Zone: Europe/Moscow
 
 💬 Programming Languages: 
-Other                    13 hrs 58 mins      ██████████░░░░░░░░░░░░░░░   39.13 % 
+Other                    13 hrs 57 mins      ██████████░░░░░░░░░░░░░░░   39.12 % 
 Dart                     12 hrs 30 mins      █████████░░░░░░░░░░░░░░░░   35.02 % 
 YAML                     3 hrs 40 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.30 % 
 Markdown                 2 hrs 9 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.05 % 
@@ -58,7 +58,7 @@ JavaScript               39 mins             ░░░░░░░░░░░�
 
 🔥 Editors: 
 Opencode Cli             10 hrs 23 mins      ███████░░░░░░░░░░░░░░░░░░   29.11 % 
-Rocket.Chat              10 hrs              ███████░░░░░░░░░░░░░░░░░░   28.01 % 
+Rocket.Chat              9 hrs 59 mins       ███████░░░░░░░░░░░░░░░░░░   28.00 % 
 Chrome                   7 hrs 46 mins       █████░░░░░░░░░░░░░░░░░░░░   21.77 % 
 Android Studio           6 hrs 53 mins       █████░░░░░░░░░░░░░░░░░░░░   19.32 % 
 Terminal                 14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.67 % 
@@ -70,7 +70,7 @@ Mac                      35 hrs 41 mins      ███████████�
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 21 hrs 1 min (58.89%)
+⏱ AI Coding Time: 21 hrs 1 min (58.9%)
 
 ✍️ 0 lines written by AI, 675 lines written by hand (0.0% AI-written)
 
@@ -103,6 +103,6 @@ TypeScript               1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 12/12/2026 13:59:38 UTC
+ Last Updated on 13/12/2026 12:00:35 UTC
 <!--END_SECTION:waka-->
 
