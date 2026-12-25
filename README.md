@@ -5,17 +5,17 @@
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=waslost0" alt="waslost0" /></p>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-4%2C821%20hrs%2048%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-4%2C826%20hrs%2058%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-193%20hrs%2056%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-202%20hrs%2038%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-40.58%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-40.57%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 2.7 MB Used in GitHub's Storage 
  > 
-> 🏆 705 Contributions in the Year 2026
+> 🏆 712 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -26,19 +26,19 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                108956 commits      ██████████░░░░░░░░░░░░░░░   41.40 % 
-🌆 Daytime                144896 commits      ██████████████░░░░░░░░░░░   55.06 % 
-🌃 Evening                9206 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   03.50 % 
-🌙 Night                  93 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
+🌞 Morning                108973 commits      ██████████░░░░░░░░░░░░░░░   41.41 % 
+🌆 Daytime                144895 commits      ██████████████░░░░░░░░░░░   55.06 % 
+🌃 Evening                9208 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   03.50 % 
+🌙 Night                  94 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
 ```
 📅 **I'm Most Productive on Friday** 
 
 ```text
-Monday                   45199 commits       ████░░░░░░░░░░░░░░░░░░░░░   17.18 % 
-Tuesday                  53107 commits       █████░░░░░░░░░░░░░░░░░░░░   20.18 % 
-Wednesday                49336 commits       █████░░░░░░░░░░░░░░░░░░░░   18.75 % 
-Thursday                 53939 commits       █████░░░░░░░░░░░░░░░░░░░░   20.50 % 
-Friday                   57547 commits       █████░░░░░░░░░░░░░░░░░░░░   21.87 % 
+Monday                   45197 commits       ████░░░░░░░░░░░░░░░░░░░░░   17.17 % 
+Tuesday                  53111 commits       █████░░░░░░░░░░░░░░░░░░░░   20.18 % 
+Wednesday                49343 commits       █████░░░░░░░░░░░░░░░░░░░░   18.75 % 
+Thursday                 53952 commits       █████░░░░░░░░░░░░░░░░░░░░   20.50 % 
+Friday                   57544 commits       █████░░░░░░░░░░░░░░░░░░░░   21.87 % 
 Saturday                 2370 commits        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.90 % 
 Sunday                   1653 commits        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.63 % 
 ```
@@ -50,42 +50,42 @@ Sunday                   1653 commits        ░░░░░░░░░░░�
 🕑︎ Time Zone: Europe/Moscow
 
 💬 Programming Languages: 
-Other                    16 hrs 28 mins      █████████░░░░░░░░░░░░░░░░   37.31 % 
-Dart                     11 hrs 35 mins      ███████░░░░░░░░░░░░░░░░░░   26.26 % 
-YAML                     3 hrs 59 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.05 % 
-Markdown                 2 hrs 45 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.23 % 
-Text                     2 hrs 24 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.45 % 
+Other                    21 hrs 25 mins      ████████████░░░░░░░░░░░░░   47.75 % 
+Dart                     10 hrs 37 mins      ██████░░░░░░░░░░░░░░░░░░░   23.69 % 
+YAML                     3 hrs 11 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.11 % 
+Text                     2 hrs 22 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.31 % 
+Markdown                 2 hrs 20 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.24 % 
 
 🔥 Editors: 
-Opencode Cli             19 hrs 54 mins      ███████████░░░░░░░░░░░░░░   45.09 % 
-Rocket.Chat              11 hrs 9 mins       ██████░░░░░░░░░░░░░░░░░░░   25.27 % 
-Android Studio           7 hrs 33 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.09 % 
-Chrome                   4 hrs 14 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.60 % 
-Terminal                 38 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.47 % 
+Opencode Cli             25 hrs 1 min        ██████████████░░░░░░░░░░░   55.78 % 
+Rocket.Chat              9 hrs 24 mins       █████░░░░░░░░░░░░░░░░░░░░   20.98 % 
+Android Studio           6 hrs 50 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.25 % 
+Chrome                   2 hrs 58 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.64 % 
+Terminal                 27 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.01 % 
 
 💻 Operating System: 
-Mac                      44 hrs 10 mins      █████████████████████████   100.00 % 
+Mac                      44 hrs 51 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 34 hrs 35 mins (78.3%)
+⏱ AI Coding Time: 37 hrs 26 mins (83.46%)
 
-✍️ 0 lines written by AI, 106 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 104 lines written by hand (0.0% AI-written)
 
-🔤 28,771,398 Input Tokens, 3,469,639 Output Tokens
+🔤 32,901,630 Input Tokens, 3,827,130 Output Tokens
 
-💵 $2091.58 Estimated AI Cost This Week
+💵 $2469.88 Estimated AI Cost This Week
 
-🧠 43 AI Sessions, 424 AI Prompts
+🧠 38 AI Sessions, 455 AI Prompts
 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📄 Detailed Prompter — average 663 characters per prompt
-🔁 Iterative Prompter — average 10 prompts per session
+📄 Detailed Prompter — average 677 characters per prompt
+🔁 Iterative Prompter — average 12 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
@@ -102,6 +102,6 @@ TypeScript               1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 24/12/2026 05:14:10 UTC
+ Last Updated on 25/12/2026 04:52:18 UTC
 <!--END_SECTION:waka-->
 
